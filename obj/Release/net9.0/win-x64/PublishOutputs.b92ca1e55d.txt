@@ -1,0 +1,4 @@
+C:\Users\emana\EmanApp\eman-app\eman-app\EmanApp\bin\Release\net9.0\win-x64\publish\appsettings.Development.json
+C:\Users\emana\EmanApp\eman-app\eman-app\EmanApp\bin\Release\net9.0\win-x64\publish\appsettings.json
+C:\Users\emana\EmanApp\eman-app\eman-app\EmanApp\bin\Release\net9.0\win-x64\publish\EmanApp.pdb
+C:\Users\emana\EmanApp\eman-app\eman-app\EmanApp\bin\Release\net9.0\win-x64\publish\EmanApp.exe

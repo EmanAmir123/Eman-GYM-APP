@@ -1,0 +1,16 @@
+﻿@model IEnumerable<EmanApp.Models.Member>
+<h2>All Members</h2>
+<table class="table table-striped">
+  <thead>
+    <tr><th>Name</th><th>Age</th><th>Email</th><th>Phone</th><th>Type</th><th>Discount</th></tr>
+  </thead>
+  <tbody>
+  @foreach (var m in Model)
+  {
+    <tr>
+      <td>@m.Name</td><td>@m.Age</td><td>@m.Email</td><td>@m.Phone</td>
+      <td>@m.MembershipType</td><td>@(m.YearlyDiscount?.ToString() ?? "-")</td>
+    </tr>
+  }
+  </tbody>
+</table>

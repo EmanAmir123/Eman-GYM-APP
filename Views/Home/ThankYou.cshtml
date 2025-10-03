@@ -1,0 +1,15 @@
+﻿@{
+    var n = TempData["SignupNumber"] as int? ?? 0;
+    var name = TempData["MemberName"] as string ?? "Member";
+    var type = TempData["MembershipType"] as string ?? "";
+    var disc = TempData["Discount"] as int?;
+}
+<h2>Thank You!</h2>
+<p>@name, your @type membership is confirmed.</p>
+<p>You are the <strong>@n</strong>th person to sign up.</p>
+@if (disc.HasValue)
+{
+  <div class="alert alert-success mt-3">
+    Special yearly discount: <strong>@disc%</strong>
+  </div>
+}

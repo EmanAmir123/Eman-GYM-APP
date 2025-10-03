@@ -1,0 +1,17 @@
+﻿@model EmanApp.Models.Member
+<h2>Search Result</h2>
+@if (Model is null)
+{
+  <div class="alert alert-warning">No member found.</div>
+}
+else
+{
+  <table class="table w-auto">
+    <tr><th>Name</th><td>@Model.Name</td></tr>
+    <tr><th>Age</th><td>@Model.Age</td></tr>
+    <tr><th>Email</th><td>@Model.Email</td></tr>
+    <tr><th>Phone</th><td>@Model.Phone</td></tr>
+    <tr><th>Type</th><td>@Model.MembershipType</td></tr>
+    <tr><th>Discount</th><td>@(Model.YearlyDiscount?.ToString() ?? "-")</td></tr>
+  </table>
+}

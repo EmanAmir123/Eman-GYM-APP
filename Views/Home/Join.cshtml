@@ -1,0 +1,35 @@
+﻿@model EmanApp.Models.Member
+@using EmanApp.Models
+<h2>Join</h2>
+<form asp-action="Join" method="post" class="row g-3">
+  <div class="col-md-6">
+    <label asp-for="Name" class="form-label"></label>
+    <input asp-for="Name" class="form-control"/>
+    <span class="text-danger" asp-validation-for="Name"></span>
+  </div>
+  <div class="col-md-3">
+    <label asp-for="Age" class="form-label"></label>
+    <input asp-for="Age" class="form-control" type="number"/>
+    <span class="text-danger" asp-validation-for="Age"></span>
+  </div>
+  <div class="col-md-6">
+    <label asp-for="Email" class="form-label"></label>
+    <input asp-for="Email" class="form-control"/>
+    <span class="text-danger" asp-validation-for="Email"></span>
+  </div>
+  <div class="col-md-6">
+    <label asp-for="Phone" class="form-label"></label>
+    <input asp-for="Phone" class="form-control"/>
+    <span class="text-danger" asp-validation-for="Phone"></span>
+  </div>
+  <div class="col-md-4">
+    <label asp-for="MembershipType" class="form-label"></label>
+    <select asp-for="MembershipType" class="form-select"
+            asp-items="Html.GetEnumSelectList<MembershipType>()"></select>
+    <span class="text-danger" asp-validation-for="MembershipType"></span>
+  </div>
+  <div class="col-12">
+    <button class="btn btn-primary">Submit</button>
+  </div>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial"/> }
