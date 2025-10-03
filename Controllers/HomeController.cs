@@ -1,4 +1,5 @@
-﻿using EmanApp.Models;
+﻿// COMMIT: no crash if email or phone empty
+using EmanApp.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace EmanApp.Controllers
@@ -41,3 +42,4 @@ namespace EmanApp.Controllers
         public IActionResult ThankYou() => View();
     }
 }
+
