@@ -1,4 +1,5 @@
-﻿using EmanApp.Models;
+﻿// COMMIT: run: dotnet watch run --urls http://localhost:5257;https://localhost:7257
+using EmanApp.Models;
 using EmanApp.Services;
 using Microsoft.AspNetCore.Authentication.Cookies;
 
@@ -34,3 +35,4 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}");
 
 app.Run();
+
