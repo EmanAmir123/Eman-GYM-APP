@@ -1,4 +1,5 @@
-﻿@model EmanApp.Models.Member
+﻿@* COMMIT: back button on search result *@
+@model EmanApp.Models.Member
 <h2>Search Result</h2>
 @if (Model is null)
 {
@@ -15,3 +16,4 @@ else
     <tr><th>Discount</th><td>@(Model.YearlyDiscount?.ToString() ?? "-")</td></tr>
   </table>
 }
+
