@@ -1,4 +1,5 @@
-﻿using System.Security.Claims;
+﻿// COMMIT: trim search boxes just in case
+using System.Security.Claims;
 using EmanApp.Models;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
@@ -62,3 +63,4 @@ namespace EmanApp.Controllers
         }
     }
 }
+
